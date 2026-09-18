@@ -21,11 +21,11 @@ jobs:
     runs-on: ubuntu-latest
     if: "!contains(github.event.head_commit.message, 'skip-sims')"
     steps:
-      - uses: actions/setup-go@v2.1.2
+      - uses: actions/setup-go@8a3a76c2171de8c3be20bec507b6d829ccae48ba # v2.1.2
       - name: install runsim
         run: |
           export GO111MODULE="on" && go get github.com/cosmos/tools/cmd/runsim@v1.0.0
-      - uses: actions/cache@v2.1.1
+      - uses: actions/cache@5ca27f25cb3a0babe750cad7e4fddd3e55f29e9a # v2.1.1
         with:
           path: ~/go/bin
           key: ${{ runner.os }}-go-runsim-binary
@@ -35,8 +35,8 @@ jobs:
     if: "!contains(github.event.head_commit.message, 'skip-sims')"
     needs: install-runsim
     steps:
-      - uses: actions/checkout@v2
-      - uses: technote-space/get-diff-action@v3
+      - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
+      - uses: technote-space/get-diff-action@164d063fe2898befdce492c6fc4c1d67a450cfaa # v3.3.0
         with:
           SUFFIX_FILTER: |
             .go
@@ -44,7 +44,7 @@ jobs:
             .sum
           SET_ENV_NAME_INSERTIONS: 1
           SET_ENV_NAME_LINES: 1
-      - uses: actions/cache@v2.1.1
+      - uses: actions/cache@5ca27f25cb3a0babe750cad7e4fddd3e55f29e9a # v2.1.1
         with:
           path: ~/go/bin
           key: ${{ runner.os }}-go-runsim-binary
@@ -58,8 +58,8 @@ jobs:
     runs-on: ubuntu-latest
     needs: install-runsim
     steps:
-      - uses: actions/checkout@v2
-      - uses: technote-space/get-diff-action@v3
+      - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
+      - uses: technote-space/get-diff-action@164d063fe2898befdce492c6fc4c1d67a450cfaa # v3.3.0
         with:
           SUFFIX_FILTER: |
             .go
@@ -67,7 +67,7 @@ jobs:
             .sum
           SET_ENV_NAME_INSERTIONS: 1
           SET_ENV_NAME_LINES: 1
-      - uses: actions/cache@v2.1.1
+      - uses: actions/cache@5ca27f25cb3a0babe750cad7e4fddd3e55f29e9a # v2.1.1
         with:
           path: ~/go/bin
           key: ${{ runner.os }}-go-runsim-binary
@@ -82,8 +82,8 @@ jobs:
     if: "!contains(github.event.head_commit.message, 'skip-sims')"
     needs: install-runsim
     steps:
-      - uses: actions/checkout@v2
-      - uses: technote-space/get-diff-action@v3
+      - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
+      - uses: technote-space/get-diff-action@164d063fe2898befdce492c6fc4c1d67a450cfaa # v3.3.0
         with:
           SUFFIX_FILTER: |
             .go
@@ -91,7 +91,7 @@ jobs:
             .sum
           SET_ENV_NAME_INSERTIONS: 1
           SET_ENV_NAME_LINES: 1
-      - uses: actions/cache@v2.1.1
+      - uses: actions/cache@5ca27f25cb3a0babe750cad7e4fddd3e55f29e9a # v2.1.1
         with:
           path: ~/go/bin
           key: ${{ runner.os }}-go-runsim-binary
@@ -106,8 +106,8 @@ jobs:
     if: "!contains(github.event.head_commit.message, 'skip-sims')"
     needs: install-runsim
     steps:
-      - uses: actions/checkout@v2
-      - uses: technote-space/get-diff-action@v3
+      - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
+      - uses: technote-space/get-diff-action@164d063fe2898befdce492c6fc4c1d67a450cfaa # v3.3.0
         with:
           SUFFIX_FILTER: |
             .go
@@ -115,7 +115,7 @@ jobs:
             .sum
           SET_ENV_NAME_INSERTIONS: 1
           SET_ENV_NAME_LINES: 1
-      - uses: actions/cache@v2.1.1
+      - uses: actions/cache@5ca27f25cb3a0babe750cad7e4fddd3e55f29e9a # v2.1.1
         with:
           path: ~/go/bin
           key: ${{ runner.os }}-go-runsim-binary

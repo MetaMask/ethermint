@@ -23,7 +23,7 @@ jobs:
       - name: install runsim
         run: |
           export GO111MODULE="on" && go get github.com/cosmos/tools/cmd/runsim@v1.0.0
-      - uses: actions/cache@v2.1.1
+      - uses: actions/cache@5ca27f25cb3a0babe750cad7e4fddd3e55f29e9a # v2.1.1
         with:
           path: ~/go/bin
           key: ${{ runner.os }}-go-runsim-binary
@@ -32,8 +32,8 @@ jobs:
     runs-on: ubuntu-latest
     needs: install-runsim
     steps:
-      - uses: actions/checkout@v2
-      - uses: actions/cache@v2.1.1
+      - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
+      - uses: actions/cache@5ca27f25cb3a0babe750cad7e4fddd3e55f29e9a # v2.1.1
         with:
           path: ~/go/bin
           key: ${{ runner.os }}-go-runsim-binary
