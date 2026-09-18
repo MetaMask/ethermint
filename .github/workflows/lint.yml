@@ -13,8 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v2
-      - uses: technote-space/get-diff-action@v3.0.1
+      - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
+      - uses: technote-space/get-diff-action@37ec085f359ad506d53a655d5410c23bcac82199 # v3.0.1
         with:
           SUFFIX_FILTER: |
             .go
